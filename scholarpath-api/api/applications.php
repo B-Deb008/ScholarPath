@@ -67,7 +67,7 @@ if ($method !== 'GET') {
 
     $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
 
-    if ($origin !== 'http://localhost:5173') {
+    if (!in_array($origin, $allowedOrigins, true)) {
         respond(false, 'Request origin not allowed.', [], 403);
     }
 

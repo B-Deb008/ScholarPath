@@ -1,11 +1,16 @@
 <?php
 
-$allowedOrigin = 'http://localhost:5173';
+$allowedOrigins = [
+    'http://localhost:5173',
+    'http://127.0.0.1:5173',
+    'http://192.168.210.214:5173'
+];
 
-if (isset($_SERVER['HTTP_ORIGIN']) &&
-    $_SERVER['HTTP_ORIGIN'] === $allowedOrigin) {
+$origin = $_SERVER['HTTP_ORIGIN'] ?? '';
 
-    header("Access-Control-Allow-Origin: $allowedOrigin");
+if (in_array($origin, $allowedOrigins, true)) {
+
+    header("Access-Control-Allow-Origin: $origin");
     header('Access-Control-Allow-Credentials: true');
     header('Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS');
     header('Access-Control-Allow-Headers: Content-Type');

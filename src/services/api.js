@@ -1,4 +1,4 @@
-const API_BASE_URL = 'http://localhost/scholarpath-api/api'
+const API_BASE_URL = `http://${window.location.hostname}/scholarpath-api/api`
 
 // Common function for communicating with PHP
 async function apiRequest(endpoint, options = {}) {
