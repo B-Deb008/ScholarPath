@@ -1,0 +1,31 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8B4057"/>
+      <stop offset="55%" stop-color="#702D40"/>
+      <stop offset="100%" stop-color="#421A2B"/>
+    </linearGradient>
+  </defs>
+
+  <path
+    d="M97 20H48L22 43V65L49 82H77L61 96H29L17 108H79L108 83V61L80 45H50L66 32H85Z"
+    fill="url(#fold)"
+  />
+
+  <path
+    d="M22 65L49 82H77L61 96H44L17 108H79L108 83L82 68H54L39 58Z"
+    fill="#C5A477"
+    opacity="0.94"
+  />
+
+  <path
+    d="M48 20L22 43L50 45L66 32H85L97 20Z"
+    fill="#9D5367"
+  />
+
+  <path
+    d="M50 45H80L108 61L82 68H54L39 58Z"
+    fill="#542238"
+  />
+</svg>

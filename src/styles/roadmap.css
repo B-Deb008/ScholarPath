@@ -1,0 +1,343 @@
+
+.sp-roadmap {
+  width: 100%;
+  color: #19283d;
+  padding: 14px 0 60px;
+  text-align: left;
+}
+
+.sp-roadmap-kicker {
+  color: #702d40;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.sp-roadmap-intro {
+  margin-bottom: 30px;
+}
+
+.sp-roadmap-intro h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(35px, 4vw, 50px);
+  line-height: 1.15;
+  color: #19283d;
+  margin: 14px 0;
+}
+
+.sp-roadmap-intro p {
+  max-width: 700px;
+  color: #807580;
+  line-height: 1.7;
+}
+
+.sp-roadmap-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 26px;
+}
+
+.sp-roadmap-summary-card {
+  display: block;
+  text-align: left;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #eee3e5;
+  border-radius: 18px;
+  color: #19283d;
+}
+
+.sp-roadmap-summary-card > span {
+  color: #702d40;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.sp-roadmap-summary-card strong {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 39px;
+  margin: 12px 0 7px;
+}
+
+.sp-roadmap-summary-card p {
+  color: #847882;
+  font-size: 13px;
+}
+
+.sp-roadmap-summary-button {
+  cursor: pointer;
+  font: inherit;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.sp-roadmap-summary-button:hover {
+  transform: translateY(-2px);
+}
+
+.sp-roadmap-summary-button.selected {
+  border-color: #b78e9a;
+}
+
+.sp-roadmap-panel {
+  background: #fff;
+  border: 1px solid #eee3e5;
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+.sp-roadmap-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 22px;
+  padding: 30px;
+  border-bottom: 1px solid #f0e6e8;
+}
+
+.sp-roadmap-panel-header h2 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  color: #19283d;
+  margin: 10px 0 0;
+}
+
+.sp-roadmap-switch {
+  display: flex;
+  background: #f7f1f3;
+  padding: 5px;
+  border-radius: 999px;
+}
+
+.sp-roadmap-switch button {
+  border: 0;
+  background: transparent;
+  padding: 12px 18px;
+  border-radius: 999px;
+  font-weight: 700;
+  color: #766773;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.sp-roadmap-switch button.active {
+  background: #702d40;
+  color: #fff;
+}
+
+.sp-roadmap-progress {
+  background: #faf6f3;
+  padding: 26px;
+  border-radius: 18px;
+  margin: 30px;
+}
+
+.sp-roadmap-progress-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.sp-roadmap-progress-top span {
+  color: #702d40;
+  font-size: 11px;
+  letter-spacing: 1.4px;
+  font-weight: 800;
+}
+
+.sp-roadmap-progress-top h3 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  color: #19283d;
+  margin: 8px 0;
+}
+
+.sp-roadmap-progress-top strong {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  color: #702d40;
+}
+
+.sp-roadmap-track {
+  background: #e9dfe2;
+  height: 10px;
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 16px 0;
+}
+
+.sp-roadmap-track div {
+  background: #702d40;
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+
+.sp-roadmap-progress p {
+  font-size: 14px;
+  color: #847882;
+  line-height: 1.6;
+}
+
+.sp-roadmap-milestones {
+  padding: 0 30px;
+}
+
+.sp-roadmap-milestone {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 0;
+  border-bottom: 1px solid #f0e6e8;
+}
+
+.sp-roadmap-step {
+  display: grid;
+  place-items: center;
+  flex: 0 0 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #f5e9ed;
+  color: #702d40;
+  font-weight: 800;
+}
+
+.sp-roadmap-milestone.completed .sp-roadmap-step {
+  background: #702d40;
+  color: white;
+}
+
+.sp-roadmap-task {
+  flex: 1;
+  min-width: 0;
+}
+
+.sp-roadmap-task > span {
+  color: #a18b92;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.sp-roadmap-task h3 {
+  color: #19283d;
+  font-size: 19px;
+  margin: 7px 0;
+}
+
+.sp-roadmap-task p {
+  color: #847882;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.sp-roadmap-check {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #702d40;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.sp-roadmap-check input {
+  accent-color: #702d40;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.sp-roadmap-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 24px 30px;
+  background: #faf6f3;
+}
+
+.sp-roadmap-bottom p {
+  color: #847882;
+  font-size: 14px;
+}
+
+.sp-roadmap-bottom button {
+  border: 0;
+  border-radius: 999px;
+  background: #702d40;
+  color: white;
+  padding: 13px 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .sp-roadmap-summary {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .sp-roadmap-summary-card:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .sp-roadmap-panel-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  .sp-roadmap-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .sp-roadmap-summary-card:first-child {
+    grid-column: auto;
+  }
+
+  .sp-roadmap-panel-header,
+  .sp-roadmap-milestones {
+    padding: 20px;
+  }
+
+  .sp-roadmap-progress {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .sp-roadmap-switch {
+    width: 100%;
+  }
+
+  .sp-roadmap-switch button {
+    flex: 1;
+    white-space: normal;
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .sp-roadmap-milestone {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .sp-roadmap-step {
+    flex-basis: 44px;
+    height: 44px;
+  }
+
+  .sp-roadmap-check {
+    margin-left: 58px;
+  }
+
+  .sp-roadmap-bottom {
+    padding: 20px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
